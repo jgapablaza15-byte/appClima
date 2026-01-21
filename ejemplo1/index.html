@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App del Clima</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>App del Clima</h1>
+      <article class="card">
+        <header class="search-bar">
+          <input
+            type="text"
+            placeholder="Ingrese ciudad"
+            aria-label="Buscador de ciudad"
+            autocomplete="off"
+          />
+          <button type="button" aria-label="Buscar clima" class="search-btn">
+            <img  src="assets/img/buscador.jpg"alt="Buscar"
+            />
+          </button>
+        </header>
+        <div class="error" role="alert">
+          <p>Nombre de ciudad inválido</p>
+        </div>
+        <section class="weather" aria-live="polite">
+          <img src="assets/img/clima.jpg" class="weather-icon" alt="Clima" />
+          <h2 class="temp">23 &deg;C</h2>
+          <h2 class="city">Santiago</h2>
+          <div class="details">
+            <div class="col">
+              <img src="assets/img/niebla.jpg" alt="Humedad" />
+              <div>
+                <p class="humidity">50%</p>
+                <p>Humedad</p>
+              </div>
+            </div>
+            <div class="col">
+              <img src="assets/img/viento.png" alt="Viento" />
+              <div>
+                <p class="wind">120 km/h</p>
+                <p>Velocidad del viento</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
